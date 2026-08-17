@@ -39,3 +39,20 @@ MAS-এর পূর্ণাঙ্গ ডকুমেন্টেশন দে�
 
 - **মূল রেপো:** [massgravel/Microsoft-Activation-Scripts](https://github.com/massgravel/Microsoft-Activation-Scripts)
 - **ডকুমেন্টেশন রেপো:** [massgravel/massgrave.dev](https://github.com/massgravel/massgrave.dev)-
+
+---
+
+## Installation
+
+### Prerequisites
+- [Git](https://git-scm.com/)
+- The appropriate runtime/toolchain for this project
+
+### Steps
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/codexvisual/Microsoft-Activation-Scripts-MAS-.git
+   cd Microsoft-Activation-Scripts-MAS-
+   ```
+2. Follow the project-specific setup (dependencies, environment variables, database, etc.).
+3. Build and run the project using its standard commands.
